@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ruta Savani — Portfolio</title>
+  <meta name="description" content="Portfolio and resume of Ruta Savani.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="logo" id="logo"></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="avatar" id="avatar"></div>
+      <div>
+        <p class="eyebrow" id="location"></p>
+        <h1 id="name"></h1>
+        <p class="title" id="title"></p>
+        <p class="tagline" id="tagline"></p>
+        <div class="actions">
+          <a class="btn primary" id="resume-btn" download>Download resume</a>
+          <a class="btn" href="#contact">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap section">
+      <h2>About</h2>
+      <div id="about-body" class="prose"></div>
+    </section>
+
+    <section id="skills" class="wrap section">
+      <h2>Skills</h2>
+      <div id="skills-body" class="skills"></div>
+    </section>
+
+    <section id="experience" class="wrap section">
+      <h2>Experience</h2>
+      <div id="experience-body" class="timeline"></div>
+    </section>
+
+    <section id="projects" class="wrap section">
+      <h2>Projects</h2>
+      <div id="projects-body" class="cards"></div>
+    </section>
+
+    <section id="education" class="wrap section">
+      <h2>Education</h2>
+      <div id="education-body" class="timeline"></div>
+    </section>
+
+    <section id="contact" class="wrap section contact">
+      <h2>Get in touch</h2>
+      <p>Open to new opportunities — the quickest way to reach me is email.</p>
+      <a class="btn primary" id="email-btn"></a>
+      <div class="socials" id="socials"></div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>© <span id="year"></span> <span id="footer-name"></span></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
