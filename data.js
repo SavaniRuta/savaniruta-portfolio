@@ -5,7 +5,7 @@
 // ─────────────────────────────────────────────────────────────
 window.PORTFOLIO = {
   name: "Ruta Savani",
-  title: "Web Developer",
+  title: "Senior Software Developer",
   tagline:
     "I build and maintain websites and web applications with WordPress, Shopify, Astro and Next.js — from custom themes and plugins to modern, migration-ready front ends.",
   currentCompany: "Flex Solutions",
@@ -17,7 +17,7 @@ window.PORTFOLIO = {
   stack: ["WordPress", "Shopify", "Payload CMS", "Astro", "Next.js", "React", "PHP", "JavaScript"],
 
   about: [
-    "I'm a web developer with hands-on experience across WordPress, Shopify, PHP, JavaScript, React, Next.js and Astro. My work spans website development, custom plugins and themes, APIs, migrations, admin panels, UI implementation and security-focused applications.",
+    "I'm a senior software developer with hands-on experience across WordPress, Shopify, PHP, JavaScript, React, Next.js and Astro. My work spans website development, custom plugins and themes, APIs, migrations, admin panels, UI implementation and security-focused applications.",
     "I came to development from a business background, and grew from entry-level work into WordPress, Shopify, APIs, modern front-end frameworks and website migrations. Today I'm focused on modern web development with React, Next.js and Astro, design workflows, and AI-assisted development with Claude, Cursor and Codex."
   ],
 
@@ -42,7 +42,7 @@ window.PORTFOLIO = {
 
   experience: [
     {
-      role: "Web Developer",
+      role: "Senior Software Developer",
       company: "Flex Solutions",
       url: "https://flexsolutions.co.in/",
       period: "2022 — Present",
